@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+
+<html>
+
+	<!-- autori: Alessia Gammerino, Vanessa Gradinaru, Alessia Naclerio, Precious Obanor -->
+	<!-- classe: 4'P sia -->
+	<!-- data di creazione: 14/04/2026 -->
+	<!-- data di ultima modifica: 14/04/2026 -->
+
+
+	<head>
+
+		<title> I sistemi informativi aziendali </title>
+		<link rel= "stylesheet" href="..\css\sito.css">
+	</head>
+
+	<body>
+
+<header>
+    <h1>I DBMS </h1>
+    <nav>
+      <p> Creato da Naclerio Alessia, Gammerino Alessia, <br>
+		Gradinaru Vanessa e Obanor Preziosa </p>
+    </nav>
+  </header>
+
+
+
+ <section class="titolo">
+
+    <h1> ARCHITETTURA ANSYSPARC </h1>
+	
+  </section>
+
+
+
+<section class="paragrafi">
+
+        <!-- LINK CON <a href> E <a name> -->
+        <p>
+          Vai alla sezione finale: 
+          <a href="#riassunto">In sintesi</a>
+        </p>
+
+		<p>
+          <a name="inizio"></a>
+          I DBMS organizzano i dati seguendo<b> l’architettura ANSYSPARC</b>, che li divide in tre livelli di<br> astrazione. Questa suddivisione serve a separare la gestione fisica dei dati dal loro utilizzo, <br>rendendo il sistema più semplice, sicuro e flessibile.
+        </p><br>
+
+		<p>Il<b> livello fisico</b> è quello più “concreto”: descrive come i dati sono realmente memorizzati nella<br> memoria del computer, cioè i file, la loro struttura e il modo in cui vengono salvati. </p><br>
+
+		<p>Sopra di questo troviamo il <b> livello concettuale</b>, che offre una visione logica globale del database.<br> Qui non interessa più come i dati sono salvati, ma cosa rappresentano: le entità (ad esempio <br>studenti), i loro attributi (nome, cognome, classe) e le relazioni tra di esse.
+</p><br>
+
+		<p>Infine c’è il <b>livello esterno</b>, chiamato anche delle viste. Questo è il livello più vicino agli utenti e <br>alle applicazioni, perché mostra solo una parte dei dati, cioè quelli necessari per uno specifico<br> utilizzo. Ogni applicazione vede quindi solo ciò che le serve e per cui è autorizzata.
+<p><br>
+
+
+		<p>In questo modo:</p><br>
+		<ul>
+			<li> il livello fisico riguarda <b>come sono salvati i dati </b></li>
+			<li> il livello concettuale riguarda<b> quali dati esistono e come sono collegati  </b></li>
+			<li> il livello esterno riguarda <b> quali dati vengono mostrati agli utenti </b> </li>
+			</ul>
+		<br>
+		<hr>
+		<br>
+
+		<p> Un <b>elemento fondamentale sono le viste</b>, perché permettono a ogni applicazione di lavorare come<br> se avesse un proprio database. Ad esempio, in un sistema scolastico, un programma per le pagelle<br> vedrà solo voti e dati degli studenti, mentre quello per le iscrizioni vedrà solo informazioni <br>anagrafiche.
+</p><br>
+
+		<!-- SEGNALIBRO FINALE -->
+		<p>
+          <a name="riassunto"></a>
+          <b>In sintesi</b>, questa struttura permette di semplificare la gestione dei dati, migliorare la sicurezza e <br>rendere indipendenti i programmi dalla struttura interna del database.
+        </p>
+
+<br>
+
+	<a href = "https://simonebortolin.gitbooks.io/informatica-quinta/content/modello_ansi_sparc_dei_dbms.html" >  Approfondimenti </a>
+
+</section>
+
+
+
+<section class= "caselle">
+	<h2>IMMAGINI</h2>
+
+    <div class="grid">
+
+      <div class="card card-img">
+      <img src = "..\Immagini\architettura.png" alt = "architettura" />
+ 
+    </div>
+  	
+
+</section>
+
+
+
+
+<footer>
+    <p>© 2026 - Creato con l'aiuto dell'AI</p>
+</footer>
+
+		
+
+	</body>
+
+</html>
